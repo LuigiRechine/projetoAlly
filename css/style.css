@@ -1,0 +1,642 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* LUIGI INÍCIO */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 140px;
+}
+
+a{
+    text-decoration: none;
+}
+
+a:visited{
+    color: black;
+}
+
+.barras1e2{
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+.barra1{
+    font-size: 15px;
+    display: flex;
+    justify-content: end;
+    list-style-type: none;
+    background-color: #b2e7f5;
+    align-items: center;
+    padding: 15px;
+    gap: 20px;
+}
+
+.fone{
+    width: 40px;
+}
+
+.ajuda{
+    width: 40px;
+}
+
+.barra2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline-end: 30px;
+    background-color: #ffffff;
+}
+
+.parteMeio{
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.parteFim{
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+}
+
+.logo{
+    width: 80px;
+}
+
+.passagem{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hospedagem{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.pacotes{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.aviao{
+    width: 40px;
+}
+
+.cama{
+    width: 40px;
+}
+
+.bolsa{
+    width: 40px;
+}
+
+.imagemInicio{
+    width: 100%;
+}
+
+.falta{
+    margin-top: 150px;
+}
+
+.inicio{
+    background-image: url('../img/FundoAlly\ \(1\).png');
+    background-size: 100% 100%;
+    height: 65dvh;
+}
+
+.btn1{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-top: 60px;
+    padding-left: 70px;
+}
+
+.desconto{
+    font-size: 110px;
+}
+
+.descontao{
+    font-size: 44px;
+}
+
+.btn2{
+    padding-top: 62px;
+}
+
+.emAte{
+    padding-left: 70px;
+}
+.juros{
+    font-size: 45px;
+    padding-left: 83px;
+}
+
+.boleto{
+    font-size: 18px;
+    padding-left: 42px;
+}
+
+.btns{
+    display: flex;
+}
+
+.btn3{
+    display: flex;
+    padding-top: 77px;
+    padding-left: 60px;
+}
+
+.conheca{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+}
+
+.ofertas{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+.ate{
+    font-size: 18px;
+}
+
+.desconto40{
+    font-size: 60px;
+    margin-top: -15px;
+}
+
+.comAte{
+    padding-top: 7px;
+    padding-left: 15px;
+}
+
+.simboloOff{
+    
+    padding-left: 6px;
+}
+
+.simbolo{
+    font-size: 50px;
+}
+
+.off{
+    margin-top: -15px;
+}
+
+.barra3{
+    color: #009CC5;
+    padding-left: 600px;
+    padding-block: 18px;
+    font-size: 9px;
+}
+
+.barra4{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-around;
+    padding: 11px;
+    background-color: #009CC5;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+.tour{
+    background-color: #BAF1FF;
+    padding-block: 5px;
+    padding-inline: 50px;
+    border-radius: 15px;
+}
+
+.aereo{
+    background-color: #BAF1FF;
+    padding-block: 5px;
+    padding-inline: 50px;
+    border-radius: 15px;
+}
+
+.hospeda{
+    background-color: #BAF1FF;
+    padding-block: 5px;
+    padding-inline: 50px;
+    border-radius: 15px;
+}
+
+.sobreNos{
+    background-color: #BAF1FF;
+    padding-block: 5px;
+    padding-inline: 50px;
+    border-radius: 15px;
+}
+
+/* LUIGI FIM */
+
+/* ANNA INÍCIO */
+
+.principalAnna{
+    background: url(../img/grecia1.jpg.webp);
+    height: 112dvh;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+
+}
+.retanguloAnna{
+   display:flex;
+   width: 50vw;
+   flex-direction: column;
+   gap: 10px;
+   align-items: center;
+   justify-content: center;
+   padding-top: 250px;
+}
+.tourAnna{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight:900;
+    font-size: 35px;
+    display: flex;
+    width: 300px;
+    height: 100px;
+    justify-content:center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    align-items:center;
+    padding:60px;
+
+}
+.textoPreAnna{
+    background-color:#ffffff ;
+    width: fit-content;/*faz a caixa se ajustar ao tamanho do texto.*/
+    border-radius: 10px;
+    font-family:cursive;
+    font-size: 17px;
+    display: block;
+    height: 60px;
+    justify-content:center;
+    background: rgba(255, 255, 255, 0.8);
+    padding-left: 20px;
+    
+}
+.botaoAnna{
+    width: 60px;
+     margin-top:-50px;
+     margin-left: 200px;
+     display: flex; 
+     align-items: center; 
+     gap: 20px;
+
+    
+}
+.partirAnna{
+    font-size: 15px;
+}
+
+.container-cardAnna{
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    height: 70dvh;
+   
+}
+
+.cardAnna{
+    width: 300px;
+    height: 460px;
+    border: 1px #cccccc solid;
+    border-radius: 16px;
+    background-color: rgb(255, 255, 255);
+}
+
+.card-imageAnna {
+    width: 100%;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+}
+
+.card-titleAnna {
+    background-color: rgb(255, 255, 255);
+    size: 1rem;
+    text-align: center;
+}
+
+.container-textoAnna{
+    padding-inline: 30px;
+    padding-top: 30px;
+    background-color: rgb(255, 255, 255);
+}
+
+.card-descriptionAnna{
+    margin-block: 15px;
+    text-align: center;
+    background-color: rgb(255, 255, 255);
+}
+
+.card-buttonAnna {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(2, 9, 70);
+    color: #cccccc;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.card-buttonAnna:hover{
+    background-color: rgb(6, 24, 189);
+}
+.tituloAnna{ 
+    display: flex;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 3rem;
+    margin-top: 50px;
+    text-align: center;   /* centraliza o conteúdo dentro da seção */
+
+}
+
+/* ANNA FIM */
+
+/* LUIGI INÍCIO */
+
+.fundoVia{
+    background: url(../img/passagens.png);
+    height: 100dvh;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.retanguloLuigi{
+   display:flex;
+   width: 50vw;
+   justify-content: center;
+   padding-top: 150px;
+}
+
+.via{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 35px;
+    display: flex;
+    width: 300px;
+    height: 100px;
+    justify-content:center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    align-items:center;
+    padding:60px;
+}
+
+.tituloPassagem{
+    margin-top: 70px;
+    margin-left: 100px;
+    font-size: 3rem;
+}
+
+.container-cardLuigi{
+    display: flex !important;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    height: 100dvh;
+    margin-top: -73px;
+   
+}
+
+.cardLuigi{
+    width: 300px;
+    height: 460px;
+    border: 1px #cccccc solid;
+    border-radius: 16px;
+    background-color: rgb(255, 255, 255);
+    margin-block: -250px
+}
+
+.card-imageLuigi {
+    width: 100%;
+    height: 200px;
+     background-color: rgb(255, 255, 255);
+     border-radius: 15px;
+}
+
+.card-titleLuigi {
+    background-color: rgb(255, 255, 255);
+    size: 1rem;
+}
+
+.container-textoLuigi{
+    padding: 30px;
+    background-color: rgb(255, 255, 255);
+}
+
+.card-idaVoltaLuigi{
+    margin-top: 50px;
+    background-color: #f1f1f1;
+    width: fit-content;
+    padding-block: 5px;
+    padding-inline: 10px;
+    border-radius: 15px;
+    margin-bottom: -10px;
+}
+
+.card-buttonLuigi {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(2, 9, 70);
+    color: #cccccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card-button:hover{
+    background-color: rgb(6, 24, 189);
+}
+
+.valor{
+    padding-inline: 30px;
+    padding-block: 15px;
+    color: #676767;
+}
+
+.idaVolta{
+    font-size: 20px;
+}
+
+.preco{
+    font-size: 35px;
+}
+
+.card-vazio{
+    width: 300px;
+    height: 460px;
+}
+
+/* LUIGI FIM */
+
+/* LUISA INÍCIO */
+
+.fundoHospLuisa{
+    background: url(../img/imageNovo.jpg);
+    height: 100dvh;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.retanguloLuisa{
+   display:flex;
+   width: 50vw;
+   justify-content: center;
+   padding-top: 150px;
+}
+
+.hospLuisa{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 35px;
+    display: flex;
+    width: 300px;
+    height: 100px;
+    justify-content:center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    align-items:center;
+    padding:60px;
+}
+
+.container-cardLuisa{
+    display: flex !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    height: 100dvh;
+    
+}
+
+.cardLuisa{
+    width: 300px;
+    height: 460px;
+    border: 1px #cccccc solid;
+    border-radius: 1px;
+    background-color: rgb(255, 255, 255);
+}
+
+.card-imageLuisa {
+    width: 100%;
+    height: 200px;
+     background-color: rgb(255, 255, 255);
+     border-radius: 15px;
+}
+
+.card-titleLuisa {
+    background-color: rgb(255, 255, 255);
+    size: 1rem;
+}
+
+.container-textoLuisa{
+    padding: 30px;
+    background-color: rgb(255, 255, 255);
+}
+
+.card-descriptionLuisa{
+    margin-block: 15px;
+    text-align:justify;
+    background-color: rgb(255, 255, 255);
+}
+
+.card-buttonLuisa {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(2, 9, 70);
+    color: #cccccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card-buttonLuisa:hover{
+    background-color: rgb(6, 24, 189);
+}
+
+.conteComLuisa{
+    background: url(../img/fundo\ \(1\).png);
+    height: 100dvh;
+    background-size: 100% 100%;
+    padding: 10x;
+    
+}
+.titleLuisa{
+    font-size: 3.5rem;
+    padding: 10px;
+    font-size: 50px;
+    text-align: center;
+}
+.subtitleLuisa{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 30px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.itemLuisa{
+   margin-left: 350px; 
+   background-color: #82d0e5;
+   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+   font-size: 25px;
+   justify-content: center;
+   align-items:center;
+   display:flex;
+   width: 50vw;
+   padding: 5px;
+   height: 100px;
+   border-radius: 10px;
+}
+.sobreNosLuisa{
+    background: url(../img/fundo2.png);
+    height: 70dvh;
+    background-size: 100% 100%;
+}
+.retLuisa{
+   display:flex;
+   width: 50vw;
+   flex-direction: column;
+   justify-content: center;
+   margin-left: 70px;
+}
+
+.sobreLuisa{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 35px;
+    display: flex;
+    width: 350px;
+    height: 100px;
+    justify-content:center;
+    background-color: #82d0e5;
+    border-radius: 10px;
+    align-items:center;
+    padding:10px;
+    
+}
+.linkLuisa{
+    list-style: none;
+    display: flex;
+    list-style: none;
+    gap: 60px;
+    align-items: center;
+}
+
+.container-linkLuisa{
+    padding: 100px;
+    display: flex;
+    gap: 100px;
+}
+
+/* LUISA FIM */
